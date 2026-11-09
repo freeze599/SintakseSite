@@ -251,7 +251,7 @@ public static class GalleryData
 
     }
 
-    }
-    
+    },
+ 
     };
 }

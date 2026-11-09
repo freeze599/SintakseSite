@@ -190,5 +190,41 @@ public static class EventData
 
     GallerySlug = "pieturzimes-tumsa-2026"
 },
+
+          new EventViewModel
+{
+    Slug = "sbardaka_vezk_2026",
+
+    Title = "Dzejas, mūzikas un mākslas pasākums Valkas novada Centrālajā bibliotēkā",
+
+    Date = new DateTime(2026, 11, 17    ),
+
+    Time = "15:00",
+
+
+Description = @"17. novembrī plkst 15.00 Valkas novada centrālajā bibliotēkā, Rīgas ielā 22, Valkā, notiks dzejas, mākslas un mūzikas pasākums „SBARDAKA VEZK/”. Tajā piedalīsies dzejnieki Zane Brūvere-Kvēpa, Šošī Klemensa, Andris Alps, māksliniece Unitsofcrime Morethanx, grāmatu izdevējs un glābējs Valters Dakša un mūziķis Ansis Rugājs.
+
+Pasākumā tiks prezentēta Zāras Nazis (Zane Brūvere) un Shoshanas Klemensas jaunā dzejas grāmata „BET TU PAMĒĢINI. BET TU UZRAKSTI.”, kura nāk klajā šogad dibinātajā izdevniecībā „Dakša un Nazis”. Pasākumā būs dzeja, mūzika, performances, kā arī bibliotēkas telpas sienu apzīmēšana, kurā aicināts piedalīties ikviens.
+
+Valters Dakša: “Šošī un Zāras sadarbība dzejas rakstīšanā iepriecina mistikas, mistērijas un brīvības garu cienošo lasītāju, jaunas vēsmas latviešu literatūrā, papildinot divu autoru, draugu, domubiedru un dzejnieku kopīgi sarakstīto krājumu tradīciju kā Ulža Bērziņa un Jura Kronberga ""Laiks"", Anšlava Eglīša un Andreja Johansona ""Mijkrēslī."" Intīma lirika, apvienojumā ar kabalistisku mistiku, kvarķirņiku draudzību un mūzikas ritmiem milēniuma noskaņās. Nāciet, būs lielisks pasākums!”
+
+Afiša: Envija.",
+
+    PosterImage =
+        "/images/Events/Sbardakavezd2026/sbardaka_vedz.jpg",
+
+    ExternalUrl =   "https://www.facebook.com/zane.bruvere.7/posts/pfbid02vwBSg2ZQju67skMb9pLaivy4fNxVgSZcqbaiihUJWpS6wiZteLyVdrzaEMDumuxl?rdid=zFdt4BH9I0PZjpgI#",
+
+    ExternalLinkText = "Plašāka informācija",
+
+    Participants =
+        "Zane Brūvere-Kvēpa, Šošī Klemensa, Andris Alps, Unitsofcrime Morethanx, Valters Dakša, Ansis Rugājs",
+
+    MusicalGuest = null,
+
+    Organizer = "",
+
+    GallerySlug = "sbardaka-vezk-2026"
+},
         };
     }
