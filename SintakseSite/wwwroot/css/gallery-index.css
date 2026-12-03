@@ -23,3 +23,11 @@
 .gallery-empty{padding:40px 24px;background:#fff;border:1px solid #e3e0d9;text-align:center;color:#62625b}
 @media(max-width:700px){.gallery-index-page{padding:20px 18px 48px}.gallery-albums{grid-template-columns:1fr;gap:24px}.gallery-index-heading{margin:26px 0 30px;padding-bottom:26px}.gallery-album-content{padding:22px}.gallery-album-content h2{font-size:32px}}
 @media(prefers-reduced-motion:reduce){.gallery-cover-link img{transition:none}.gallery-cover-link:hover img{transform:none}}
+.gallery-cover-link img.sbardaka-cover {
+    object-fit: contain;
+    object-position: center;
+}
+
+.gallery-cover-link:has(img.sbardaka-cover) {
+    background: #d3d3d3;
+}
